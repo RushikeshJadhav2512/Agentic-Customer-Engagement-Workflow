@@ -1,0 +1,31 @@
+[
+  {
+    "id": "CUST-1001",
+    "name": "Maya Patel",
+    "company": "Acme Foods",
+    "industry": "food distribution",
+    "business_type": "smb",
+    "email": "maya.patel@acmefoods.example",
+    "onboarding_status": "new",
+    "documents_received": ["tax_registration"],
+    "engagement_history": [
+      "Asked about integrating supplier ordering with the existing ERP.",
+      "Prefers concise email updates and a Thursday implementation call."
+    ],
+    "business_goal": "Connect supplier ordering to the ERP before the next quarter."
+  },
+  {
+    "id": "CUST-1002",
+    "name": "Alex Chen",
+    "company": "Northstar Trading",
+    "industry": "industrial supplies",
+    "business_type": "enterprise",
+    "email": "alex.chen(at)northstar.example",
+    "onboarding_status": "new",
+    "documents_received": ["tax_registration", "bank_proof"],
+    "engagement_history": [
+      "Requested a guided onboarding and a single point of contact."
+    ],
+    "business_goal": "Set up centralized purchasing for the regional teams."
+  }
+]
